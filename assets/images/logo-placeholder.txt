@@ -1,0 +1,13 @@
+LOGO PLACEHOLDER
+
+Please add your logo image here as "logo.png"
+
+Recommended specifications:
+- Size: 60x60 pixels (or larger, will be scaled)
+- Format: PNG (transparent background preferred)
+- File name: logo.png
+
+If you don't have a logo yet, you can:
+1. Use a text-based logo temporarily
+2. Create one at: https://www.canva.com/
+3. Or use your company/organization logo

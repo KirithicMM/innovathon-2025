@@ -1,0 +1,16 @@
+#logs
+*.log
+#Environment
+venv/
+
+.env
+
+__pycache__/
+
+#database
+innavathon.db
+
+#testing file
+testmain.py
+
+.DS_Store
