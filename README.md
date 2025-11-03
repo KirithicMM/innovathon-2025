@@ -16,7 +16,7 @@ innavathon-2025/
 │   ├── main.py            # FastAPI backend
 │   ├── requirements.txt   # Python dependencies
 │   ├── .env.example       # Environment variables template
-│   └── innavathon.db     # SQLite database (auto-created)
+│   └── innavathon.db      #SQLite database (auto-created)
 └── README.md              # This file
 ```
 
